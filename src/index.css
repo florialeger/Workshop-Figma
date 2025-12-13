@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+html {
+  font-size: 17px;
+}
+
+body {
+  @apply bg-fill-primary text-label-primary font-inter;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1 {
+  @apply font-garamond text-h1-regular;
+}
+
+h2 {
+  @apply font-inter text-h2-regular;
+}
+
+p {
+  @apply font-inter text-body-regular;
+}
+
+code {
+  font-family: "Monaco", "Courier New", monospace;
+  @apply bg-fill-secondary px-1.5 py-0.5 rounded text-sm;
+}

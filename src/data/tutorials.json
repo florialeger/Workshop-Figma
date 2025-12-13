@@ -1,0 +1,94 @@
+[
+  {
+    "id": "responsive-button-autolayout",
+    "title": "Simple  Button",
+    "description": {
+      "short": "responsive button with auto layout",
+      "long": "A practical introduction to Figma's most powerful responsive tools. You will learn how to structure a button using <b>Auto Layout</b> to handle padding and alignment, and apply <b>Constraints</b> to ensure it adapts perfectly to any screen width."
+    },
+    "meta": {
+      "time": "5 min",
+      "level": "Beginner",
+      "thumbnailUrl": "/src/assets/thumbnails/tuto1.jpg"
+    },
+    "steps": [
+      {
+        "stepId": 1,
+        "title": "Create the label",
+        "description": "Press <b>T</b>, click anywhere on the canvas, and type \"Get Started\".",
+        "tip": "Always start with the text content before drawing a rectangle.",
+        "videoUrl": "/src/assets/videos/tuto1-step1.mp4"
+      },
+      {
+        "stepId": 2,
+        "title": "Style the typography",
+        "description": "With the text selected, look at the <b>Text</b> section in the right sidebar. Set the Font to <b>Inter</b>, Weight to <b>Medium</b>, and Size to <b>24px</b>.",
+        "videoUrl": "/src/assets/videos/tuto1-step2.mp4"
+      },
+      {
+        "stepId": 3,
+        "title": "Add Auto Layout",
+        "description": "Press <b>Shift + A</b> to wrap the text in an Auto Layout frame. In the Layers panel (left), rename this frame to 'Button'.",
+        "tip": "Auto Layout allows the button to grow automatically if you change the text later.",
+        "videoUrl": "/src/assets/videos/tuto1-step3.mp4"
+      },
+      {
+        "stepId": 4,
+        "title": "Adjust spacing and alignment",
+        "description": "Go to the Auto Layout section in the right sidebar:<ul><li>1. Set <b>Vertical Padding</b> to 16px.</li><li>2. Click the <b>Center Icon</b> in the alignment grid (middle dot).</li><li>3. Ensure Vertical Resizing is set to <b>Hug</b>.</li></ul>",
+        "tip": "Setting resizing to \"Hug\" keeps the button container tight to the text size.",
+        "videoUrl": "/src/assets/videos/tuto1-step4.mp4"
+      },
+      {
+        "stepId": 5,
+        "title": "Style the Button",
+        "description": "Let's make it pop. In the right sidebar:<ul><li><b>Fill:</b> Change 'Solid' to 'Linear'. Set top to #AFD7FE and bottom to #8AC5FE.</li><li><b>Stroke:</b> Click +. Set color to #FFFFFF (White) at 20% opacity. Set position to <b>Inside</b>.</li><li><b>Corner Radius:</b> Set it to 16.</li></ul>",
+        "videoUrl": "/src/assets/videos/tuto1-step5.mp4",
+        "assets": [
+          { "name": "Top Color", "type": "copy", "url": "AFD7FE" },
+          { "name": "Bottom Color", "type": "copy", "url": "8AC5FE" }
+        ]
+      },
+      {
+        "stepId": 6,
+        "title": "Create the Phone Screen",
+        "description": "Press <b>F</b> to open the Frame tool. In the right sidebar, select <b>iPhone 14/15 Pro</b> (or any 393px width screen). Rename the frame to \"Screen\".",
+        "videoUrl": "/src/assets/videos/tuto1-step6.mp4"
+      },
+      {
+        "stepId": 7,
+        "title": "Place the button",
+        "description": "Drag and drop your 'Button' inside the \"Screen\" frame.",
+        "tip": "Look at the Layers panel on the left. Ensure \"Button\" is nested <b>inside</b> \"Screen\".",
+        "videoUrl": "/src/assets/videos/tuto1-step7.mp4"
+      },
+      {
+        "stepId": 8,
+        "title": "Set the Width",
+        "description": "We want a 20px margin on each side. Select the button. In the <b>W (Width)</b> field in the right sidebar, type: <strong>393-40</strong> and press Enter.",
+        "tip": "Figma calculates the math automatically to give you the perfect width (353px).",
+        "videoUrl": "/src/assets/videos/tuto1-step8.mp4"
+      },
+      {
+        "stepId": 9,
+        "title": "Position the Button",
+        "description": "Let's place it perfectly at the bottom.<ul><li>Select the button and press <b>Alt + H</b> (Center horizontally).</li><li>Press <b>Alt + S</b> (Align bottom).</li><li>Hold <b>Shift</b> and press the <b>Up Arrow</b> key twice.</li></ul>",
+        "tip": "Holding Shift moves objects by 10px. Pressing it twice creates a 20px bottom margin.",
+        "videoUrl": "/src/assets/videos/tuto1-step9.mp4"
+      },
+      {
+        "stepId": 10,
+        "title": "Set Constraints",
+        "description": "Go to the <b>Constraints</b> tab (Right sidebar), set Horizontal to <b>Left and Right</b> and set Vertical to <b>Bottom</b>.",
+        "tip": "The button will now stretch if the screen gets wider, and stick to the bottom if the screen gets taller.",
+        "videoUrl": "/src/assets/videos/tuto1-step10.mp4"
+      },
+      {
+        "stepId": 11,
+        "title": "Test your work",
+        "description": "Select the 'Screen' frame. Drag the right edge to make it wider or narrower. The button should stretch and shrink automatically!",
+        "videoUrl": "/src/assets/videos/tuto1-step11.mp4"
+      }
+    ]
+  }
+]
